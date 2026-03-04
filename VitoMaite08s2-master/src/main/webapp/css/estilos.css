@@ -1,0 +1,391 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9fc;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Header */
+header#cabeceralogo {
+    background: linear-gradient(90deg, #ff6a4c, #ff4b2b);
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header#cabeceralogo h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation Menu */
+nav#menuprincipal {
+    background-color: #292929;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+nav#menuprincipal ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav#menuprincipal ul li {
+    position: relative;
+}
+
+nav#menuprincipal ul li a {
+    color: #fff;
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s, background 0.3s;
+}
+
+nav#menuprincipal ul li a:hover {
+    background-color: #444;
+    color: #ff6a4c;
+}
+
+nav#menuprincipal ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background-color: #292929;
+    z-index: 10;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+nav#menuprincipal ul li:hover ul {
+    display: block;
+}
+
+nav#menuprincipal ul li ul li a {
+    padding: 10px 20px;
+    font-size: 13px;
+}
+
+/* Main Content */
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+#botonCS, #botonMP, #botonLikes, #botonMatches {
+    background: linear-gradient(90deg, #ff4b2b, #ff6a4c);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+#botonCS:hover, #botonMP:hover, #botonLikes:hover, #botonMatches:hover {
+    background-color: #ff7a64;
+    transform: scale(1.05);
+}
+
+#mensajeBienvenida {
+    margin-left: 20px;
+    font-size: 18px;
+    color: #666;
+    font-weight: 500;
+}
+
+#fotoUsuario {
+    width: 100px;
+    height: 100px;
+    margin-left: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff6a4c;
+}
+
+/* Sections */
+section {
+    margin: 20px 0;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav#gestionarAficiones, nav#gestionarBusquedas, nav#gestionarLikes nav#gestionarModificaciones {
+    margin-bottom: 20px;
+}
+
+ul#gestionaraficiones, ul#gestionarbusquedas, ul#gestionarlikes, ul#gestionarmodificaciones{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+ul#gestionaraficiones li, ul#gestionarbusquedas li, ul#gestionarlikes li, ul#gestionarmodificaciones li {
+    padding: 5px 10px;
+    background: #ff6a4c;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+
+
+/* Buttons */
+button {
+    background: linear-gradient(90deg, #ff4b2b, #ff6a4c);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+button:hover {
+    background: #ff7a64;
+    transform: scale(1.05);
+}
+
+button:focus {
+    outline: none;
+}
+
+/* Footer */
+/* Footer Mejorado */
+footer#pielogo {
+    background: #292929; /* Fondo oscuro */
+    color: #000000; /* Texto gris claro */
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+    border-top: 3px solid #ff4b2b; /* Línea roja arriba del footer */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1); /* Sombra superior */
+}
+
+footer#pielogo small {
+    color: #000000; /* Texto de menor contraste */
+    margin-top: 10px;
+    display: block;
+    font-size: 12px;
+}
+
+/* Enlaces en el Footer */
+footer#pielogo a {
+    color: #ff6a4c; /* Enlaces en color destacado */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer#pielogo a:hover {
+    color: #ff4b2b;
+    text-decoration: underline;
+}
+
+/* Media Queries */
+@media screen and (max-width: 768px) {
+    nav#menuprincipal ul {
+        flex-direction: column;
+    }
+
+    #cerrarSesionContainer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #foto {
+        margin: 0 auto 10px auto;
+    }
+
+    section {
+        margin: 10px;
+    }
+}
+
+/* Map */
+#map {
+    height: 400px;
+    width: 100%;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.map-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Forms */
+form {
+    background: #fff;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 400px;
+}
+
+input {
+    background-color: #f1f1f1;
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    margin: 10px 0;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+span {
+    font-size: 12px;
+    color: #1000;
+    text-align: center;
+    display: block;
+}
+
+/* Formulario */
+form#busqueda {
+    display: flex;
+    flex-direction: column; /* Coloca los elementos uno debajo del otro */
+    width: 100%;
+    max-width: 500px; /* Ancho máximo para el formulario */
+    margin: 0 auto; /* Centra el formulario en la página */
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Espaciado entre los elementos */
+form#busqueda label {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem; /* Espacio debajo de la etiqueta */
+    font-weight: bold;
+    color: #333;
+}
+
+form#busqueda input,
+form#busqueda select,
+form#busqueda button {
+    font-size: 1rem;
+    padding: 10px;
+    margin-bottom: 1rem; /* Espacio entre los elementos del formulario */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+}
+
+/* Botón Buscar */
+form#busqueda button {
+    background-color: #ff5733;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form#busqueda button:hover {
+    background-color: #e14a2a;
+}
+
+/* Responsividad */
+@media screen and (max-width: 768px) {
+    form#busqueda {
+        padding: 15px;
+    }
+    form#busqueda label,
+    form#busqueda input,
+    form#busqueda select,
+    form#busqueda button {
+        font-size: 1rem;
+    }
+}
+
+p {
+    margin-bottom: 20px; /* Espaciado entre párrafos */
+    line-height: 1.6; /* Mejor legibilidad */
+    font-size: 1rem;
+}
+/* Forms */
+form {
+    background: transparent;  /* Cambiado de #fff a transparent */
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 400px;
+}
+
+form#busqueda {
+    background-color: transparent;  /* Cambiado de #fff a transparent */
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Modificación adicional si es necesario: */
+input {
+    background-color: transparent; /* Cambiado de #f1f1f1 a transparent */
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    margin: 10px 0;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 14px;
+}
+#cerrarSesionContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+#mensajeBienvenida {
+    margin-left: 20px;
+    font-size: 18px;
+    color: #666;
+    font-weight: 500;
+    flex-grow: 1;  /* Esto hace que el mensaje de bienvenida ocupe todo el espacio disponible */
+    text-align: left;  /* Alinea el texto a la izquierda */
+}
+
+#fotoUsuario {
+    width: 100px;
+    height: 100px;
+    margin-left: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff6a4c;
+    order: 2;  /* Asegura que la imagen esté a la derecha */
+}
+
+/* Aseguramos que el contenedor sea flexible */
+#cerrarSesionContainer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+
